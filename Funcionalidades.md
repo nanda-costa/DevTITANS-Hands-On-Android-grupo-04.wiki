@@ -1,5 +1,4 @@
 <!-- slide -->
-# Funcionalidades
 * **Login com conta mestre**: Autenticação via credenciais configuradas nas Preferências.
 * **Autofill de login**: Opção de salvar e preencher automaticamente o campo de login.
 * **Lista de senhas**: Visualização centralizada das senhas persistidas localmente.
