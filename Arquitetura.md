@@ -1,4 +1,3 @@
-# Arquitetura
 O projeto segue o padrão **MVVM (Model-View-ViewModel)**:
 
 ### Fluxo de Comunicação
