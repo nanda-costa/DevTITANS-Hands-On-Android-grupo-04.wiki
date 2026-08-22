@@ -5,9 +5,12 @@ Permite cadastrar, listar, editar e proteger senhas por três de uma conta mestr
 
 ## índice da Wiki
 * [[Arquitetura]]
-* [[Tech Stack]]
-* [[Funcionalidades]]
 * [[Como rodar o projeto]]
 * [[Equipe e Divisão de Tarefas]]
+* [[Funcionalidades]]
+* [[Tech Stack]]
+
+
+
 
 
