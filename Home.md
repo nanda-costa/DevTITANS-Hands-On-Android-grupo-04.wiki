@@ -9,7 +9,5 @@ Permite cadastrar, listar, editar e proteger senhas por três de uma conta mestr
 * [[Funcionalidades]]
 * [[Como rodar o projeto]]
 * [[Equipe e Divisão de Tarefas]]
-<!-- slide -->
-# Arquitetura
-O projeto segue o padrão **MVVM (Model-View-ViewModel)**:
+
 
