@@ -19,14 +19,14 @@ ui/screens/ (View)        ui/viewmodel/ (ViewModel)       data/ (Model)
 ### Estrutura de Pastas
 ```text
 PlainText/app/src/main/java/com/example/plaintext/
-??? data/
-?   ??? dao/            # PasswordDao, PreferencesDao
-?   ??? di/              # M�dulos Hilt
-?   ??? model/           # Entidades e modelos de UI
-?   ??? repository/      # PasswordDBStore
-??? ui/
-?   ??? screens/          # Composables (Telas)
-?   ??? viewmodel/        # ViewModels (L�gica de UI)
-?   ??? theme/            # Estilos Compose
-??? utils/                # Helpers globais
+├── data/
+│   ├── dao/            # PasswordDao, PreferencesDao
+│   ├── di/              # DataDiModule (Room + Hilt)
+│   ├── model/           # Entities (Password) e modelos de UI (PasswordInfo)
+│   └── repository/      # PasswordDBStore
+├── ui/
+│   ├── screens/          # Composables: login, list, editList, preferences, hello
+│   ├── viewmodel/        # ListViewModel, PreferencesViewModel, SensorsViewModel
+│   └── theme/            # Cores, tipografia, tema Compose
+└── utils/                # Helpers (ex.: NavType para argumentos parcelable)
 ```
