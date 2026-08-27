@@ -1,4 +1,3 @@
-<!-- slide -->
 # Equipe e Divisão de Tarefas
 ### Integrantes e Contribuições
 * **Fernanda Costa**: Modelo de dados, Room, Hilt (DI), padronização dos ViewModels.

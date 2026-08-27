@@ -10,7 +10,7 @@ ui/screens/ (View)        ui/viewmodel/ (ViewModel)       data/ (Model)
 ```
 
 ### Divisão de Camadas
-* **Model** (`data/`): Contém entidades Room (`Password`), DAOs, `PasswordDBStore` (repositório) e módulos Hilt para provisãoo de dependências.
+* **Model** (`data/`): Contém entidades Room (`Password`), DAOs, `PasswordDBStore` (repositório) e módulos Hilt para provisão de dependências.
 * **ViewModel** (`ui/viewmodel/`): Gerencia o estado de cada tela (ex: `ListViewState`) de forma centralizada usando `.copy()`.
 * **View** (`ui/screens/`): Composables que consomem o estado do ViewModel via `hiltViewModel()`.
 * **Navegação**: Rotas tipadas definidas em `PlainTextAppState.kt` via `Screen` (@Serializable).

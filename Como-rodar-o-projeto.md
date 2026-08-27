@@ -1,5 +1,3 @@
-<!-- slide -->
-
 ### Pré-requisitos
 * Android Studio (Ladybug ou superior).
 * SDK Android instalado (API 34).
@@ -13,7 +11,7 @@
    ```
 3. **Versão do Java**: Garanta que o Gradle JDK está configurado para **Java 17 ou 21** em `File > Settings > Build Tools > Gradle`.
 4. **Execução**:
-   * Pela IDE: Clique no bot�o **Run**.
+   * Pela IDE: Clique no botão **Run**.
    * Pelo Terminal:
      ```bash
      cd PlainText
